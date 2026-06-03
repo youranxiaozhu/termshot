@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "termshot"
+version = "1.0.0"
+description = "Turn terminal output into beautiful shareable images"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "ZhuChaojie", email = "zhuchaojie@example.com"},
+]
+keywords = ["terminal", "screenshot", "image", "cli", "developer-tools"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Documentation",
+    "Topic :: Utilities",
+]
+dependencies = [
+    "Pillow>=10.0.0",
+    "Pygments>=2.16.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/zhuchaojie/termshot"
+Repository = "https://github.com/zhuchaojie/termshot"
+Issues = "https://github.com/zhuchaojie/termshot/issues"
+
+[project.scripts]
+termshot = "termshot.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["termshot*"]
